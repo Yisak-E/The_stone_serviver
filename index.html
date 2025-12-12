@@ -20,12 +20,78 @@
 
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#fafafa">
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
+<body class="bg-gray-100 p-0 m-0">
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
+  <div class="bg-gray-700 text-white flex flex-col justify-center items-center max-h-screen p-0">
+   <div class="grid grid-cols-3 gap-2 h-screen w-full p-10 flex flex-col justify-center items-center">
+     <div class="col-span-1 h-full bg-gray-900  p-10 flex flex-col justify-center items-center">
+      <h1 class="text-2xl text-center italic ">Current game info</h1>
+       <label for="username">player name: </label>
+       <input type="text" name="username" id="username" placeholder="Player name" class="w-full"/>
+       <label for="score">Score: </label>
+       <input type="number" name="score" id="score" placeholder="Score" class="w-full" disabled/>
+
+       <div class="p-10 flex justify-center items-center">
+         <button class="rounded-l-lg border-1 border-gray-500 bg-green-500 p-2">New Game</button>
+         <button class="rounded-r-lg border-1 border-white/50 bg-red-700/60 p-2"> Quite</button>
+       </div>
+
+        </div>
+
+     <div class="col-span-1 bg-gray-700 h-screen flex flex-col  items-center">
+          <div class="relative  bg-black text-white p-2 rounded-full">
+            stone
+          </div>
+
+          <div class="relative  w-full bg-black text-white p-2 rounded-full">
+            human
+          </div>
+
+      </div>
+
+
+     <div class="col-span-1 bg-gray-900 h-screen p-10 flex flex-col justify-center items-center">
+      <h3 class="text-2xl text-center italic">leader board</h3>
+       <table>
+         <thead>
+         <tr>
+           <th>player</th>
+           <th>score</th>
+         </tr>
+         </thead>
+         <tbody>
+         <tr>
+           <td>Alexi</td>
+           <td>100</td>
+         </tr>
+         <tr>
+           <td>Alexi</td>
+           <td>100</td>
+         </tr>
+         <tr>
+           <td>Alexi</td>
+           <td>100</td>
+         </tr>
+         <tr>
+           <td>Alexi</td>
+           <td>100</td>
+         </tr>
+         <tr>
+           <td>Alexi</td>
+           <td>100</td>
+         </tr>
+         </tbody>
+       </table>
+   </div>
+   </div>
+
+
+
+
+  </div>
   <script src="js/app.js"></script>
 
 </body>

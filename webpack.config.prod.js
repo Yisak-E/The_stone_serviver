@@ -4,6 +4,19 @@ const HtmlWebpackPlugin = require('html-webpack-plugin');
 const CopyPlugin = require('copy-webpack-plugin');
 
 module.exports = merge(common, {
+   entry: "./src/index.ts",
+  module: {
+    rules: [
+      {
+        test: /\.tsx?$/,
+        use: "ts-loader",
+        exclude: /node_modules/,
+      },
+    ],
+  },
+  resolve: {
+    extensions: [".ts", ".tsx", ".js"],
+  },
   mode: 'production',
   plugins: [
     new HtmlWebpackPlugin({
@@ -24,3 +37,5 @@ module.exports = merge(common, {
     }),
   ],
 });
+
+
